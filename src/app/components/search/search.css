@@ -1,0 +1,96 @@
+.app {
+    width: min(640px, calc(100% - 32px));
+    margin: 0 auto;
+    padding: 32px 0;
+    color: white;
+    text-align: left;
+}
+
+.search__label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.search__input {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid;
+    border-radius: 4px;
+    background: transparent;
+    color: white;
+    font: inherit;
+    outline: none;
+    padding: 10px 12px;
+}
+
+.search__input:focus {
+    outline: 1px solid;
+}
+
+.autocomplete {
+    margin-top: 8px;
+    max-height: 280px;
+    overflow-y: auto;
+    border: 1px solid;
+    border-radius: 4px;
+}
+
+.autocomplete__message {
+    padding: 14px;
+    text-align: center;
+}
+
+.user-row {
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr);
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+    border: 0;
+    border-bottom: 1px solid;
+    background: transparent;
+    cursor: pointer;
+    font: inherit;
+    padding: 10px;
+    color: white;
+    text-align: left;
+}
+
+.user-row:last-child {
+    border-bottom: 0;
+}
+
+.user-row:hover,
+.user-row:focus-visible {
+    outline: none;
+}
+
+.user-row__avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.user-card {
+    margin-top: 20px;
+    border: 1px solid;
+    border-radius: 4px;
+    padding: 16px;
+}
+
+.user-card__avatar {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.user-card h2 {
+    margin: 8px 0;
+}
+
+.user-card p {
+    margin: 4px 0;
+}
